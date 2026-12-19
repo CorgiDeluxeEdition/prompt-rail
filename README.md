@@ -22,6 +22,8 @@ Text you save becomes part of your script library. You can revoke either permiss
 
 If you enable iCloud sync, the app stores a copy of your library, including saved transcripts, marks and settings, in your private iCloud account. You can turn sync off in Settings. Turning it off does not erase an existing cloud copy. Your device’s own backup settings may also apply.
 
+To avoid syncing with or deleting from the wrong iCloud account, Prompt Rail keeps an account identifier from Apple on this device. The developer does not receive it. Restoring a library can affect other devices when they sync.
+
 Apple handles purchases and restores. The app checks your purchase status through StoreKit to unlock features. The developer does not receive your payment card details. Apple’s services are covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.
 
 If you export text or a backup, you choose the destination. The recipient or service you select can access that copy under its own policies.

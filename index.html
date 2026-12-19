@@ -45,15 +45,17 @@
     </details>
     <details>
       <summary>Why is dictation unavailable?</summary>
-      <p>Voice Dictation requires Full Access and on-device US English speech recognition. Check Microphone and Speech Recognition permissions in your device’s Privacy &amp; Security settings. If local recognition is unavailable, you can still type or paste your script.</p>
+      <p>Voice Dictation requires Full Access and on-device US English speech recognition. Check Microphone and Speech Recognition permissions in your device’s Privacy &amp; Security settings. On iPhone, also check <strong>Settings → General → Keyboard → Enable Dictation</strong>. You can still type or paste your script.</p>
+      <p>If the timer advances but the microphone stays silent, end any iPhone Mirroring or Xcode Device Hub <strong>View Screen</strong> session. Use the unlocked phone directly. Check the selected input, then try Voice Memos. If Voice Memos is also silent, restart the phone and test it again. <a href="https://developer.apple.com/documentation/xcode/interacting-with-your-app-in-device-hub">Apple explains when remote control blocks microphone access</a>.</p>
     </details>
     <details>
       <summary>How do I sync my iPhone and iPad?</summary>
-      <p>Use the same Apple Account on both devices and enable iCloud Drive. With Full Access, turn on <strong>Sync with iCloud</strong> in Prompt Rail’s Settings on both devices. Choose <strong>Sync Now</strong> while connected.</p>
+      <p>Use the same Apple Account on both devices and enable iCloud Drive. With Full Access, turn on <strong>Sync with iCloud</strong> in Prompt Rail’s Settings on both devices. Choose <strong>Sync Now</strong> while connected. If you change Apple Accounts, check which account you want to use before turning sync back on. Your local scripts can merge into that account.</p>
     </details>
     <details>
       <summary>How do backups and deletion work?</summary>
-      <p>With Full Access, open Settings to save a JSON backup of up to 500 scripts. Restoring replaces your current library and settings. Keep a separate copy before restoring.</p>
+      <p>With Full Access, open Settings to save a JSON copy of your script library. Keep a separate copy before restoring. Restore replaces your scripts and settings, and syncing can remove scripts missing from the backup on other devices.</p>
+      <p>If a large backup needs more memory, save your work, close other apps and try again. Keep the original file. A memory warning is separate from a warning about free storage.</p>
       <p>If an iCloud deletion could not finish, sync pauses. Open About &amp; Privacy, choose Retry iCloud Deletion and confirm you’re using the original Apple Account. This removes the current cloud copy, including changes made there since your first attempt. New local scripts stay on this device.</p>
     </details>
     <details>

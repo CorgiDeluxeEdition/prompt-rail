@@ -14,7 +14,7 @@ Prompt Rail saves your scripts, retake marks, reading preferences and settings o
 
 ### Microphone and speech recognition
 
-If you start Voice Dictation, the app asks for microphone and speech recognition permissions to turn your speech into editable text. It requires on-device recognition. If that is unavailable, dictation stops instead of sending audio to a server. The app does not save audio recordings or capture video.
+Prompt Rail requests microphone and speech recognition access when you start a voice feature. Dictation turns speech into editable text. On builds with Follow my voice, temporary recognized words locate the current line without changing your script. The app discards that temporary text when following stops. Both features require on-device recognition. If unavailable, you can continue manually. The app does not save or upload audio recordings or capture video.
 
 Text you save becomes part of your script library. You can revoke either permission in your device’s Privacy &amp; Security settings and continue typing or pasting scripts.
 

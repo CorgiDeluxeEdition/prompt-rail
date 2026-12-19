@@ -10,7 +10,7 @@ Last updated December 19, 2026
 
 ### What stays on your device
 
-Prompt Rail saves your scripts, retake marks, reading preferences and settings on your iPhone or iPad so you can pick up where you left off. It also keeps local counters for review reminders. The app has no ads, tracking or third-party analytics. The developer does not sell or rent your data.
+Prompt Rail saves your scripts, retake marks, reading preferences and settings on your iPhone or iPad so you can pick up where you left off. It also keeps local counters for review reminders. To prevent older copies from restoring deleted scripts, the app retains deleted script identifiers and dates in the library until you restore those scripts or clear the library. The app has no ads, tracking or third-party analytics. The developer does not sell or rent your data.
 
 ### Microphone and speech recognition
 
@@ -30,7 +30,7 @@ If you export text or a backup, you choose the destination. The recipient or ser
 
 Your saved scripts remain until you remove them. Delete an individual script in <strong>Scripts</strong>, or open <strong>About &amp; Privacy</strong> and choose <strong>Delete all saved data</strong> to clear the active library, marks and settings. Read the confirmation to see whether it includes iCloud. If a cloud deletion is pending, reconnect and choose <strong>Retry iCloud Deletion</strong>.
 
-Deleting a library does not remove copies you exported, separate device backups or Apple purchase records. The app may keep a damaged file locally for recovery. Removing the app from the device also removes its local app files. Manage backups and any remaining iCloud data separately in your Apple Account settings.
+Deleting a library does not remove copies you exported, separate device backups or Apple purchase records. The app may keep a damaged file locally for recovery until you delete all saved data. Retrying an unfinished iCloud deletion removes only the current cloud copy. Removing the app from the device also removes its local app files. Manage backups and any remaining iCloud data separately in your Apple Account settings.
 
 ### This website and support
 

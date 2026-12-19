@@ -1,0 +1,43 @@
+# Prompt Rail
+
+**[View Privacy Policy](https://corgideluxeedition.github.io/prompt-rail/privacy.html)** · **[Get Support](https://corgideluxeedition.github.io/prompt-rail/)**
+
+## Privacy policy
+
+Prompt Rail works without an app account. The developer does not collect your scripts, recordings or personal data through the app.
+
+Last updated December 19, 2026
+
+### What stays on your device
+
+Prompt Rail saves your scripts, retake marks, reading preferences and settings on your iPhone or iPad so you can pick up where you left off. It also keeps local counters for review reminders. The app has no ads, tracking or third-party analytics. The developer does not sell or rent your data.
+
+### Microphone and speech recognition
+
+If you start Voice Dictation, the app asks for microphone and speech recognition permissions to turn your speech into editable text. It requires on-device recognition. If that is unavailable, dictation stops instead of sending audio to a server. The app does not save audio recordings or capture video.
+
+Text you save becomes part of your script library. You can revoke either permission in your device’s Privacy &amp; Security settings and continue typing or pasting scripts.
+
+### iCloud, purchases and exports
+
+If you enable iCloud sync, the app stores a copy of your library, including saved transcripts, marks and settings, in your private iCloud account. You can turn sync off in Settings. Turning it off does not erase an existing cloud copy. Your device’s own backup settings may also apply.
+
+Apple handles purchases and restores. The app checks your purchase status through StoreKit to unlock features. The developer does not receive your payment card details. Apple’s services are covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.
+
+If you export text or a backup, you choose the destination. The recipient or service you select can access that copy under its own policies.
+
+### Keeping and deleting data
+
+Your saved scripts remain until you remove them. Delete an individual script in <strong>Scripts</strong>, or open <strong>About &amp; Privacy</strong> and choose <strong>Delete all saved data</strong> to clear the active library, marks and settings. Read the confirmation to see whether it includes iCloud. If a cloud deletion is pending, reconnect and choose <strong>Retry iCloud Deletion</strong>.
+
+Deleting a library does not remove copies you exported, separate device backups or Apple purchase records. The app may keep a damaged file locally for recovery. Removing the app from the device also removes its local app files. Manage backups and any remaining iCloud data separately in your Apple Account settings.
+
+### This website and support
+
+GitHub Pages hosts these pages and logs visitors’ IP addresses for security. This site adds no analytics or advertising cookies. Opening a public issue shares your GitHub username and your message with the developer and other visitors. Posts can remain visible after an issue is closed. You can edit or remove your own comments where GitHub permits. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
+
+We use issue reports to answer questions and troubleshoot the app. Any changes to this policy will appear on this page with an updated date.
+
+### Contact
+
+[GitHub Issues](https://github.com/CorgiDeluxeEdition/prompt-rail/issues) is public. You need a GitHub account to post. Leave out private content, screenshots, receipts and personal details.

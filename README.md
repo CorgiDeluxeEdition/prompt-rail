@@ -14,7 +14,7 @@ Prompt Rail saves your scripts, retake marks, reading preferences and settings o
 
 ### Microphone and speech recognition
 
-Prompt Rail requests microphone and speech recognition access when you start a voice feature. Dictation turns speech into editable text. Follow my voice uses temporary recognized words to find your place without changing your script. The app discards that temporary text when following stops. Both features require on-device recognition. If unavailable, you can continue manually. Prompt Rail never saves or uploads microphone audio.
+Prompt Rail asks for microphone and speech recognition access only when you start dictation. On supported devices, it turns spoken US English into editable text on your device. Prompt Rail never saves or uploads microphone audio. Reading a script and using Read Aloud work without microphone access.
 
 Prompt Rail uses only the microphone input of Apple’s capture system. It never asks for camera access, takes photos or records video. If you want to film a take, use a separate camera.
 

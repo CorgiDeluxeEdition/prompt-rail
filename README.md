@@ -6,7 +6,7 @@
 
 Prompt Rail works without an app account. The developer does not collect your scripts, recordings or personal data through the app.
 
-Last updated December 19, 2026
+Last updated December 20, 2026
 
 ### What stays on your device
 
@@ -14,7 +14,9 @@ Prompt Rail saves your scripts, retake marks, reading preferences and settings o
 
 ### Microphone and speech recognition
 
-Prompt Rail requests microphone and speech recognition access when you start a voice feature. Dictation turns speech into editable text. On builds with Follow my voice, temporary recognized words locate the current line without changing your script. The app discards that temporary text when following stops. Both features require on-device recognition. If unavailable, you can continue manually. The app does not save or upload audio recordings or capture video.
+Prompt Rail requests microphone and speech recognition access when you start a voice feature. Dictation turns speech into editable text. Follow my voice uses temporary recognized words to find your place without changing your script. The app discards that temporary text when following stops. Both features require on-device recognition. If unavailable, you can continue manually. Prompt Rail never saves or uploads microphone audio.
+
+Prompt Rail uses only the microphone input of Apple’s capture system. It never asks for camera access, takes photos or records video. If you want to film a take, use a separate camera.
 
 Text you save becomes part of your script library. You can revoke either permission in your device’s Privacy &amp; Security settings and continue typing or pasting scripts.
 
